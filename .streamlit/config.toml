@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+font = "Special Gothic:https://fonts.googleapis.com/css2?family=Special+Gothic:wght@400..700&display=swap"
+primaryColor = "#1E1E1E"
+backgroundColor = "#F7F7F4"
+secondaryBackgroundColor = "#EEEEEA"
+textColor = "#1E1E1E"
+borderColor = "#E4E4DF"
+baseRadius = "medium"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F2EE"
